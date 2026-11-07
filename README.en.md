@@ -6,7 +6,6 @@ Placeholder for empty lists or pages.
 
 - Category：Feedback
 - Since：0.1.0
-- Docs：[empty](../../../docs/en/components/empty.md)
 
 ## Install
 
@@ -40,16 +39,16 @@ import { UEmpty } from '@uilo/kit-empty';
 
 ### Props
 
-| Prop           | Type     | Default | Description  |
-| -------------- | -------- | ------- | ------------ |
-| `title?`       | `string` | `''`    | Title.       |
-| `description?` | `string` | `—`     | Description. |
-| `size?`        | `'sm'    | 'md'`   | `'md'`       | Size. |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `title?` | `string` | `''` | Title. |
+| `description?` | `string` | `—` | Description. |
+| `size?` | `'sm' | 'md'` | `'md'` | Size. |
 
 ### Slots
 
-| Slot     | Description  |
-| -------- | ------------ |
+| Slot | Description |
+| --- | --- |
 | `action` | Action area. |
 
 ## Examples
