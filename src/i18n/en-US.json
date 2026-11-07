@@ -1,0 +1,9 @@
+{
+  "meta.title": "Empty",
+  "meta.description": "Placeholder for empty lists or pages.",
+  "props.title": "Title.",
+  "props.description": "Description.",
+  "props.size": "Size.",
+  "slots.action": "Action area.",
+  "examples.BasicDemo": "Basic usage"
+}
