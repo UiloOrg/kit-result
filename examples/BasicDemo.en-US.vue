@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { UButton } from '@uilo/kit-button';
 
-import { UEmpty } from '../src';
+import { UEmpty } from '@uilo/kit-empty';
 </script>
 
 <template>
