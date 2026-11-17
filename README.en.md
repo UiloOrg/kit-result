@@ -6,17 +6,12 @@ Placeholder for empty lists or pages.
 
 - Category：Feedback
 - Since：0.1.0
+- Repository：[UiloOrg/kit-empty](https://github.com/UiloOrg/kit-empty)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-empty
-```
-
-Import styles：
-
-```ts
-import '@uilo/kit-empty/style.css';
 ```
 
 ## Usage
@@ -35,22 +30,26 @@ import { UEmpty } from '@uilo/kit-empty';
 </template>
 ```
 
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+
 ## API
 
 ### Props
 
-| Prop           | Type     | Default | Description  |
-| -------------- | -------- | ------- | ------------ |
-| `title?`       | `string` | `''`    | Title.       |
-| `description?` | `string` | `—`     | Description. |
-| `size?`        | `'sm'    | 'md'`   | `'md'`       | Size. |
+| Prop           | Type         | Default | Description  |
+| -------------- | ------------ | ------- | ------------ |
+| `title?`       | `string`     | `''`    | Title.       |
+| `description?` | `string`     | `—`     | Description. |
+| `size?`        | `'sm'        | 'md'`   | `'md'`       | Size. |
+| `loading?`     | `boolean`    | `false` | —            |
+| `image?`       | `string`     | `—`     | —            |
+| `actionText?`  | `string`     | `—`     | —            |
+| `onAction?`    | `() => void` | `—`     | —            |
 
 ### Slots
 
 | Slot     | Description  |
 | -------- | ------------ |
 | `action` | Action area. |
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage

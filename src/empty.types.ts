@@ -12,6 +12,17 @@ export interface Props {
    * @default 'md'
    */
   size?: 'sm' | 'md';
+  /**
+   * 是否加载中。
+   * @default false
+   */
+  loading?: boolean;
+  /** 图片地址；加载失败时回退内置图标。 */
+  image?: string;
+  /** 操作按钮文案。 */
+  actionText?: string;
+  /** 操作按钮点击回调。 */
+  onAction?: () => void;
 }
 
 /** 空状态插槽。 */

@@ -6,17 +6,12 @@
 
 - 分类：反馈
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-empty](https://github.com/UiloOrg/kit-empty)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-empty
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-empty/style.css';
 ```
 
 ## 使用
@@ -35,22 +30,26 @@ import { UEmpty } from '@uilo/kit-empty';
 </template>
 ```
 
+## 示例
+
+- `BasicDemo.vue`：基础用法
+
 ## API
 
 ### 属性
 
-| 属性           | 类型     | 默认值 | 说明       |
-| -------------- | -------- | ------ | ---------- |
-| `title?`       | `string` | `''`   | 标题。     |
-| `description?` | `string` | `—`    | 说明文本。 |
-| `size?`        | `'sm'    | 'md'`  | `'md'`     | 尺寸。 |
+| 属性           | 类型         | 默认值  | 说明                               |
+| -------------- | ------------ | ------- | ---------------------------------- |
+| `title?`       | `string`     | `''`    | 标题。                             |
+| `description?` | `string`     | `—`     | 说明文本。                         |
+| `size?`        | `'sm'        | 'md'`   | `'md'`                             | 尺寸。 |
+| `loading?`     | `boolean`    | `false` | 是否加载中。                       |
+| `image?`       | `string`     | `—`     | 图片地址；加载失败时回退内置图标。 |
+| `actionText?`  | `string`     | `—`     | 操作按钮文案。                     |
+| `onAction?`    | `() => void` | `—`     | 操作按钮点击回调。                 |
 
 ### 插槽
 
 | 插槽     | 说明       |
 | -------- | ---------- |
 | `action` | 操作区域。 |
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
