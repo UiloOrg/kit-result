@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { captureStep } from '@uilo/test-utils/playwright';
 
-test('empty：示例渲染', async ({ page }, testInfo) => {
+test('result：示例渲染', async ({ page }, testInfo) => {
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await page.goto('/');

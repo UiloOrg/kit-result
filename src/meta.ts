@@ -1,10 +1,8 @@
 /** 组件元信息，供文档生成器读取。 */
 export const meta = {
-  name: 'UEmpty',
+  name: 'UResult',
   category: 'feedback',
   since: '0.1.0',
-  i18n: {
-    'zh-CN': { title: '空状态', description: '列表或页面的空状态占位。' },
-    'en-US': { title: 'Empty', description: 'Empty state placeholder for lists and pages.' },
-  },
+  title: '结果状态',
+  description: '统一展示空、错误、成功与加载状态，共用同一套布局与操作区。',
 } as const;

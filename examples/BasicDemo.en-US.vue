@@ -1,11 +1,15 @@
 <script setup lang="ts">
-import { UButton } from '@uilo/kit-button';
+import { UResult } from '@uilo/kit-result';
 
-import { UEmpty } from '@uilo/kit-empty';
+const browse = (): void => undefined;
 </script>
 
 <template>
-  <UEmpty title="No apps yet" description="Install apps to launch and update them here.">
-    <template #action><UButton variant="primary">Browse marketplace</UButton></template>
-  </UEmpty>
+  <UResult
+    status="empty"
+    title="No apps yet"
+    description="Install apps to launch and update them here."
+    action-text="Browse marketplace"
+    @action="browse"
+  />
 </template>

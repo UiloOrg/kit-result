@@ -1,2 +1,9 @@
-export { default as UEmpty } from './UEmpty.vue';
-export type { Props as EmptyProps, Slots as EmptySlots } from './empty.types';
+export { default as UResult } from './UResult.vue';
+export type {
+  Props as ResultProps,
+  Emits as ResultEmits,
+  Slots as ResultSlots,
+  ResultActionVariant,
+  ResultSize,
+  ResultStatus,
+} from './result.types';

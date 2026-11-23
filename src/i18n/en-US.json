@@ -1,9 +1,20 @@
 {
-  "meta.title": "Empty",
-  "meta.description": "Placeholder for empty lists or pages.",
+  "meta.title": "Result",
+  "meta.description": "Displays empty, error, success and loading states with one shared layout and action area.",
+  "props.status": "Status; controls the default visual and accessibility semantics.",
   "props.title": "Title.",
   "props.description": "Description.",
   "props.size": "Size.",
-  "slots.action": "Action area.",
-  "examples.BasicDemo": "Basic usage"
+  "props.image": "Custom image URL; falls back to the status icon when loading fails.",
+  "props.imageAlt": "Alternative text for the custom image.",
+  "props.showIcon": "Whether to show the status icon; the loading indicator always renders for loading.",
+  "props.actionText": "Action label; empty hides the automatic button.",
+  "props.actionVariant": "Action visual variant; derived from the status by default.",
+  "events.action": "Emitted when the automatic action button is clicked.",
+  "slots.icon": "Custom status visual; takes precedence over image and the default icon.",
+  "slots.default": "Extra content between the description and the action.",
+  "slots.action": "Custom action area; takes precedence over the automatic button.",
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Four states",
+  "examples.VisualDemo": "Visual variants"
 }
