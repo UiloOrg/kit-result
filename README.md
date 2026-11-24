@@ -1,6 +1,8 @@
 # UResult 结果状态
 
-> 自动生成，请修改 `src/*.types.ts` 的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+简体中文 | [English](https://github.com/UiloOrg/kit-result/blob/main/README.en.md)
+
+> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
 
 统一展示空、错误、成功与加载状态，共用同一套布局与操作区。
 

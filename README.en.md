@@ -1,6 +1,8 @@
 # UResult Result
 
-> Auto-generated. Edit TSDoc in `src/*.types.ts` or `src/meta.ts`, then run `pnpm docs:gen`.
+[简体中文](https://github.com/UiloOrg/kit-result/blob/main/README.md) | English
+
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
 Displays empty, error, success and loading states with one shared layout and action area.
 
@@ -74,7 +76,7 @@ const browse = (): void => undefined;
 
 #### `ResultStatus`
 
-结果状态。
+Result status.
 
 ```ts
 'empty' | 'error' | 'success' | 'loading';
@@ -82,7 +84,7 @@ const browse = (): void => undefined;
 
 #### `ResultSize`
 
-结果组件尺寸。
+Result size.
 
 ```ts
 'sm' | 'md' | 'lg';
@@ -90,7 +92,7 @@ const browse = (): void => undefined;
 
 #### `ResultActionVariant`
 
-操作按钮视觉变体。
+Action visual variant.
 
 ```ts
 'primary' | 'secondary' | 'danger';
