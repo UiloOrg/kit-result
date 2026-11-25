@@ -23,6 +23,6 @@
 
 - `status` 决定语义：error 使用 alert，loading / success 使用 status；不得由调用方重复声明。
 - 状态视觉、标题、说明与操作区共用同一布局；不得为单一状态复制结构。
-- 中文是唯一源：TSDoc 与 `src/meta.ts` 写中文；英文只写 `src/i18n/en-US.json`。
+- 中文是唯一源：TSDoc 写中文；中文文案写 `src/i18n/zh-CN.json`，英文写 `src/i18n/en-US.json`；必要元数据（`name`/`since`/`examplesOrder`）在 `package.json` 的 `uilo`。
 - 组件内不得硬编码用户可见文案；文案走 props / slots。
 - 只消费 `--uilo-*` token；测试放 `tests/`。

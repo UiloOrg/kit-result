@@ -6,4 +6,4 @@ export type {
   ResultActionVariant,
   ResultSize,
   ResultStatus,
-} from './result.types';
+} from './UResult.vue';

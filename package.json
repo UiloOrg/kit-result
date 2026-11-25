@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-result",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Uilo 统一结果状态组件",
   "type": "module",
   "main": "./dist/index.js",
@@ -87,6 +87,8 @@
       "BasicDemo",
       "FeaturesDemo",
       "VisualDemo"
-    ]
+    ],
+    "name": "UResult",
+    "since": "0.1.0"
   }
 }

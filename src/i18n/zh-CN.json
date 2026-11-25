@@ -1,4 +1,6 @@
 {
+  "meta.title": "结果状态",
+  "meta.description": "统一展示空、错误、成功与加载状态，共用同一套布局与操作区。",
   "examples.FeaturesDemo": "四种状态",
   "examples.VisualDemo": "视觉变体"
 }
