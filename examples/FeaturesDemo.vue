@@ -11,6 +11,14 @@ const retry = (): void => undefined;
       <UResult status="empty" title="暂无数据" description="创建第一条记录后会显示在这里。" />
     </section>
     <section class="demo-item">
+      <h3 class="demo-item__title">信息状态</h3>
+      <UResult status="info" title="新版本可用" description="更新后即可使用新功能。" />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">警告状态</h3>
+      <UResult status="warning" title="配额不足" description="请清理空间后继续。" />
+    </section>
+    <section class="demo-item">
       <h3 class="demo-item__title">错误状态</h3>
       <UResult
         status="error"

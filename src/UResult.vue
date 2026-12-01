@@ -1,7 +1,7 @@
 <script lang="ts">
 /** 结果状态。
  * @en Result status. */
-export type ResultStatus = 'empty' | 'error' | 'success' | 'loading';
+export type ResultStatus = 'empty' | 'info' | 'warning' | 'error' | 'success' | 'loading';
 
 /** 结果组件尺寸。
  * @en Result size. */
@@ -107,16 +107,18 @@ const actionVariant = computed(
 );
 const role = computed(() => {
   if (props.status === 'error') return 'alert';
-  if (props.status === 'success' || props.status === 'loading') return 'status';
+  if (['success', 'loading', 'info', 'warning'].includes(props.status)) return 'status';
   return undefined;
 });
 const live = computed(() => {
   if (props.status === 'error') return 'assertive';
-  if (props.status === 'success' || props.status === 'loading') return 'polite';
+  if (['success', 'loading', 'info', 'warning'].includes(props.status)) return 'polite';
   return undefined;
 });
 const iconPaths: Record<Exclude<ResultStatus, 'loading'>, string[]> = {
   empty: ['M4 7h16v12H4z', 'M4 7l2-3h12l2 3', 'M9 12h6'],
+  info: ['M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z', 'M12 11v5', 'M12 8h.01'],
+  warning: ['M12 3 2 21h20Z', 'M12 9v5', 'M12 17h.01'],
   error: ['M12 3 2 21h20Z', 'M12 9v5', 'M12 17h.01'],
   success: ['M21 12a9 9 0 1 1-3-6.7', 'm8 12 3 3 5-6'],
 };
@@ -228,6 +230,16 @@ const paths = computed(() => {
 .u-result__icon--error {
   color: var(--uilo-color-state-danger);
   background: var(--uilo-color-state-danger-bg);
+}
+
+.u-result__icon--info {
+  color: var(--uilo-color-state-info);
+  background: var(--uilo-color-state-info-bg);
+}
+
+.u-result__icon--warning {
+  color: var(--uilo-color-state-warning);
+  background: var(--uilo-color-state-warning-bg);
 }
 
 .u-result__icon--success {

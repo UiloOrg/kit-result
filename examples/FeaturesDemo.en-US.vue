@@ -11,6 +11,18 @@ const retry = (): void => undefined;
       <UResult status="empty" title="No data" description="The first record will appear here." />
     </section>
     <section class="demo-item">
+      <h3 class="demo-item__title">Info</h3>
+      <UResult
+        status="info"
+        title="Update available"
+        description="Update to use the new features."
+      />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Warning</h3>
+      <UResult status="warning" title="Quota low" description="Free up space to continue." />
+    </section>
+    <section class="demo-item">
       <h3 class="demo-item__title">Error</h3>
       <UResult
         status="error"

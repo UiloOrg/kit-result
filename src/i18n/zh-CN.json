@@ -1,6 +1,20 @@
 {
   "meta.title": "结果状态",
-  "meta.description": "统一展示空、错误、成功与加载状态，共用同一套布局与操作区。",
-  "examples.FeaturesDemo": "四种状态",
+  "meta.description": "统一展示空、信息、警告、错误、成功与加载状态，共用同一套布局与操作区。",
+  "props.status": "状态；决定默认图标、颜色与无障碍语义。",
+  "props.title": "标题。",
+  "props.description": "说明文本。",
+  "props.size": "尺寸。",
+  "props.image": "自定义图片地址；加载失败时回退状态图标。",
+  "props.imageAlt": "自定义图片替代文本。",
+  "props.showIcon": "是否显示状态图标；loading 状态始终显示加载指示器。",
+  "props.actionText": "操作按钮文案；为空时不显示自动按钮。",
+  "props.actionVariant": "操作按钮视觉变体；默认按状态推导。",
+  "events.action": "点击自动操作按钮时触发。",
+  "slots.icon": "自定义状态视觉，优先于图片与默认图标。",
+  "slots.default": "说明与操作区之间的补充内容。",
+  "slots.action": "自定义操作区，优先于自动按钮。",
+  "examples.BasicDemo": "基础用法",
+  "examples.FeaturesDemo": "六种状态",
   "examples.VisualDemo": "视觉变体"
 }

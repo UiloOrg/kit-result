@@ -4,7 +4,7 @@ English | [简体中文](https://github.com/UiloOrg/kit-result/blob/main/README.
 
 > Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
 
-Displays empty, error, success and loading states with one shared layout and action area.
+Displays empty, info, warning, error, success and loading states with one shared layout and action area.
 
 - Category：Feedback
 - Since：0.1.0
@@ -45,7 +45,7 @@ const browse = (): void => undefined;
 </template>
 ```
 
-### Four states
+### Six states
 
 ```vue
 <script setup lang="ts">
@@ -59,6 +59,18 @@ const retry = (): void => undefined;
     <section class="demo-item">
       <h3 class="demo-item__title">Empty</h3>
       <UResult status="empty" title="No data" description="The first record will appear here." />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Info</h3>
+      <UResult
+        status="info"
+        title="Update available"
+        description="Update to use the new features."
+      />
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Warning</h3>
+      <UResult status="warning" title="Quota low" description="Free up space to continue." />
     </section>
     <section class="demo-item">
       <h3 class="demo-item__title">Error</h3>
@@ -220,7 +232,7 @@ const illustration =
 Result status.
 
 ```ts
-'empty' | 'error' | 'success' | 'loading';
+'empty' | 'info' | 'warning' | 'error' | 'success' | 'loading';
 ```
 
 #### `ResultSize`

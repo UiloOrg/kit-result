@@ -47,6 +47,18 @@ describe('UResult', () => {
     expect(wrapper.find('.u-result__icon--success').exists()).toBe(true);
   });
 
+  it('信息与警告态使用 status 语义和对应图标', () => {
+    const info = mount(UResult, { props: { status: 'info', title: '提示' } });
+    expect(info.classes()).toContain('u-result--info');
+    expect(info.attributes('role')).toBe('status');
+    expect(info.find('.u-result__icon--info').exists()).toBe(true);
+
+    const warning = mount(UResult, { props: { status: 'warning', title: '注意' } });
+    expect(warning.classes()).toContain('u-result--warning');
+    expect(warning.attributes('role')).toBe('status');
+    expect(warning.find('.u-result__icon--warning').exists()).toBe(true);
+  });
+
   it('加载态展示指示器并标记 busy，忽略图片', () => {
     const wrapper = mount(UResult, {
       props: { status: 'loading', image: '/loading.svg', description: '加载中' },

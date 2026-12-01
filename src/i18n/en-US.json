@@ -1,6 +1,6 @@
 {
   "meta.title": "Result",
-  "meta.description": "Displays empty, error, success and loading states with one shared layout and action area.",
+  "meta.description": "Displays empty, info, warning, error, success and loading states with one shared layout and action area.",
   "props.status": "Status; controls the default visual and accessibility semantics.",
   "props.title": "Title.",
   "props.description": "Description.",
@@ -15,6 +15,6 @@
   "slots.default": "Extra content between the description and the action.",
   "slots.action": "Custom action area; takes precedence over the automatic button.",
   "examples.BasicDemo": "Basic usage",
-  "examples.FeaturesDemo": "Four states",
+  "examples.FeaturesDemo": "Six states",
   "examples.VisualDemo": "Visual variants"
 }
