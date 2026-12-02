@@ -198,13 +198,13 @@ const illustration =
 | 属性             | 类型                  | 默认值    | 说明                                                 |
 | ---------------- | --------------------- | --------- | ---------------------------------------------------- |
 | `status?`        | `ResultStatus`        | `'empty'` | 状态；决定默认图标、颜色与无障碍语义。               |
-| `title?`         | `string`              | `—`       | 标题。                                               |
-| `description?`   | `string`              | `—`       | 说明文本。                                           |
+| `title?`         | `string`              | `''`      | 标题。                                               |
+| `description?`   | `string`              | `''`      | 说明文本。                                           |
 | `size?`          | `ResultSize`          | `'md'`    | 尺寸。                                               |
-| `image?`         | `string`              | `—`       | 自定义图片地址；加载失败时回退状态图标。             |
-| `imageAlt?`      | `string`              | `—`       | 自定义图片替代文本。                                 |
+| `image?`         | `string`              | `''`      | 自定义图片地址；加载失败时回退状态图标。             |
+| `imageAlt?`      | `string`              | `''`      | 自定义图片替代文本。                                 |
 | `showIcon?`      | `boolean`             | `true`    | 是否显示状态图标；`loading` 状态始终显示加载指示器。 |
-| `actionText?`    | `string`              | `—`       | 操作按钮文案；为空时不显示自动按钮。                 |
+| `actionText?`    | `string`              | `''`      | 操作按钮文案；为空时不显示自动按钮。                 |
 | `actionVariant?` | `ResultActionVariant` | `—`       | 操作按钮视觉变体；默认按状态推导。                   |
 
 ### 事件

@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as UResult } from './UResult.vue';
 export type {
   Props as ResultProps,

@@ -202,13 +202,13 @@ const illustration =
 | Prop             | Type                  | Default   | Description                                                                        |
 | ---------------- | --------------------- | --------- | ---------------------------------------------------------------------------------- |
 | `status?`        | `ResultStatus`        | `'empty'` | Status; controls the default visual and accessibility semantics.                   |
-| `title?`         | `string`              | `—`       | Title.                                                                             |
-| `description?`   | `string`              | `—`       | Description.                                                                       |
+| `title?`         | `string`              | `''`      | Title.                                                                             |
+| `description?`   | `string`              | `''`      | Description.                                                                       |
 | `size?`          | `ResultSize`          | `'md'`    | Size.                                                                              |
-| `image?`         | `string`              | `—`       | Custom image URL; falls back to the status icon when loading fails.                |
-| `imageAlt?`      | `string`              | `—`       | Alternative text for the custom image.                                             |
+| `image?`         | `string`              | `''`      | Custom image URL; falls back to the status icon when loading fails.                |
+| `imageAlt?`      | `string`              | `''`      | Alternative text for the custom image.                                             |
 | `showIcon?`      | `boolean`             | `true`    | Whether to show the status icon; the loading indicator always renders for loading. |
-| `actionText?`    | `string`              | `—`       | Action label; empty hides the automatic button.                                    |
+| `actionText?`    | `string`              | `''`      | Action label; empty hides the automatic button.                                    |
 | `actionVariant?` | `ResultActionVariant` | `—`       | Action visual variant; derived from the status by default.                         |
 
 ### Events

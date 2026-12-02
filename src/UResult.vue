@@ -76,10 +76,10 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 import { computed, ref, watch } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   status: 'empty',
   title: '',
   description: '',
@@ -89,7 +89,8 @@ const props = withDefaults(defineProps<Props>(), {
   actionText: '',
 });
 const emit = defineEmits<Emits>();
-const size = useComponentSize(props, ['sm', 'md', 'lg'] as const);
+const props = useComponentProps('UResult', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'] as const, 'UResult');
 defineSlots<Slots>();
 
 const imageFailed = ref(false);
@@ -102,7 +103,7 @@ watch(
 const showImage = computed(() => Boolean(props.image) && !imageFailed.value);
 const isLoading = computed(() => props.status === 'loading');
 const showStatusIcon = computed(() => props.showIcon && props.status !== 'loading');
-const actionVariant = computed(
+const resolvedActionVariant = computed(
   () => props.actionVariant ?? (props.status === 'empty' ? 'secondary' : 'primary'),
 );
 const role = computed(() => {
@@ -131,7 +132,7 @@ const paths = computed(() => {
 <template>
   <div
     class="u-result"
-    :class="[`u-result--${size}`, `u-result--${status}`]"
+    :class="[`u-result--${resolvedSize}`, `u-result--${status}`]"
     :role="role"
     :aria-live="live"
     :aria-busy="isLoading ? 'true' : undefined"
@@ -176,7 +177,7 @@ const paths = computed(() => {
           v-if="actionText"
           type="button"
           class="u-result__action-button"
-          :class="`u-result__action-button--${actionVariant}`"
+          :class="`u-result__action-button--${resolvedActionVariant}`"
           @click="emit('action')"
         >
           {{ actionText }}
