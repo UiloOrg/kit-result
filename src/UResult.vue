@@ -208,8 +208,8 @@ const paths = computed(() => {
 }
 
 .u-result__image {
-  width: 96px;
-  height: 96px;
+  width: var(--uilo-size-96);
+  height: var(--uilo-size-96);
   object-fit: contain;
 }
 
@@ -217,15 +217,15 @@ const paths = computed(() => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: var(--uilo-size-40);
+  height: var(--uilo-size-40);
   background: var(--uilo-color-bg-subtle);
   border-radius: var(--uilo-radius-full);
 }
 
 .u-result__icon svg {
-  width: 22px;
-  height: 22px;
+  width: var(--uilo-size-22);
+  height: var(--uilo-size-22);
 }
 
 .u-result__icon--error {
@@ -249,53 +249,53 @@ const paths = computed(() => {
 }
 
 .u-result__spinner {
-  width: 28px;
-  height: 28px;
-  border: 3px solid var(--uilo-color-border-strong);
+  width: var(--uilo-size-28);
+  height: var(--uilo-size-28);
+  border: var(--uilo-border-width-heavy) solid var(--uilo-color-border-strong);
   border-top-color: var(--uilo-color-action-primary);
   border-radius: var(--uilo-radius-full);
   animation: u-result-spin 0.8s linear infinite;
 }
 
 .u-result--sm .u-result__icon {
-  width: 32px;
-  height: 32px;
+  width: var(--uilo-size-32);
+  height: var(--uilo-size-32);
 }
 
 .u-result--sm .u-result__icon svg {
-  width: 18px;
-  height: 18px;
+  width: var(--uilo-size-18);
+  height: var(--uilo-size-18);
 }
 
 .u-result--sm .u-result__spinner {
-  width: 22px;
-  height: 22px;
-  border-width: 2px;
+  width: var(--uilo-size-22);
+  height: var(--uilo-size-22);
+  border-width: var(--uilo-border-width-strong);
 }
 
 .u-result--lg .u-result__icon {
-  width: 48px;
-  height: 48px;
+  width: var(--uilo-size-48);
+  height: var(--uilo-size-48);
 }
 
 .u-result--lg .u-result__icon svg {
-  width: 26px;
-  height: 26px;
+  width: var(--uilo-size-26);
+  height: var(--uilo-size-26);
 }
 
 .u-result--lg .u-result__spinner {
-  width: 34px;
-  height: 34px;
+  width: var(--uilo-size-34);
+  height: var(--uilo-size-34);
 }
 
 .u-result--sm .u-result__image {
-  width: 72px;
-  height: 72px;
+  width: var(--uilo-size-72);
+  height: var(--uilo-size-72);
 }
 
 .u-result--lg .u-result__image {
-  width: 120px;
-  height: 120px;
+  width: var(--uilo-size-120);
+  height: var(--uilo-size-120);
 }
 
 .u-result__title {
@@ -314,7 +314,7 @@ const paths = computed(() => {
 }
 
 .u-result__description {
-  max-width: 420px;
+  max-width: var(--uilo-size-420);
   margin: 0;
   font-size: var(--uilo-font-size-13);
 }
@@ -351,7 +351,7 @@ const paths = computed(() => {
 .u-result__action-button--primary {
   color: var(--uilo-color-action-primary-fg);
   background: var(--uilo-color-action-primary);
-  border: 1px solid var(--uilo-color-action-primary);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-action-primary);
 }
 
 .u-result__action-button--primary:hover {
@@ -362,7 +362,7 @@ const paths = computed(() => {
 .u-result__action-button--secondary {
   color: var(--uilo-color-text-primary);
   background: var(--uilo-color-bg-surface);
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
 }
 
 .u-result__action-button--secondary:hover {
@@ -372,7 +372,7 @@ const paths = computed(() => {
 .u-result__action-button--danger {
   color: var(--uilo-color-text-inverse);
   background: var(--uilo-color-state-danger);
-  border: 1px solid var(--uilo-color-state-danger);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-state-danger);
 }
 
 .u-result__action-button--danger:hover {
