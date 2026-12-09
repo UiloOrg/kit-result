@@ -81,6 +81,8 @@ import { computed, ref, watch } from 'vue';
 
 const rawProps = withDefaults(defineProps<Props>(), {
   status: 'empty',
+  size: 'md',
+  actionVariant: undefined,
   title: '',
   description: '',
   image: '',
@@ -336,16 +338,12 @@ const paths = computed(() => {
 }
 
 .u-result__action-button {
+  min-height: max(var(--uilo-control-height-md), var(--uilo-control-height-touch-min));
   padding: var(--uilo-space-2) var(--uilo-space-4);
   font-family: inherit;
   font-size: var(--uilo-font-size-13);
   border-radius: var(--uilo-radius-md);
   cursor: pointer;
-}
-
-.u-result__action-button:focus-visible {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-focus-ring-offset);
 }
 
 .u-result__action-button--primary {
@@ -354,9 +352,11 @@ const paths = computed(() => {
   border: var(--uilo-border-width-hairline) solid var(--uilo-color-action-primary);
 }
 
-.u-result__action-button--primary:hover {
-  background: var(--uilo-color-action-primary-hover);
-  border-color: var(--uilo-color-action-primary-hover);
+@media (hover: hover) and (pointer: fine) {
+  .u-result__action-button--primary:hover {
+    background: var(--uilo-color-action-primary-hover);
+    border-color: var(--uilo-color-action-primary-hover);
+  }
 }
 
 .u-result__action-button--secondary {
@@ -375,9 +375,11 @@ const paths = computed(() => {
   border: var(--uilo-border-width-hairline) solid var(--uilo-color-state-danger);
 }
 
-.u-result__action-button--danger:hover {
-  background: var(--uilo-color-state-danger-fg);
-  border-color: var(--uilo-color-state-danger-fg);
+@media (hover: hover) and (pointer: fine) {
+  .u-result__action-button--danger:hover {
+    background: var(--uilo-color-state-danger-fg);
+    border-color: var(--uilo-color-state-danger-fg);
+  }
 }
 
 @keyframes u-result-spin {
