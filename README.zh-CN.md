@@ -16,7 +16,7 @@
 - 分类：反馈
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-result](https://github.com/UiloOrg/kit-result)
-- 文档：[uilo.dev/zh-CN/components/result](https://uilo.dev/zh-CN/components/result)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/result](https://uiloorg.github.io/kit/zh-CN/components/result)
 
 ## 安装
 
