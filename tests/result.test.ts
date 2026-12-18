@@ -77,6 +77,15 @@ describe('UResult', () => {
     expect(wrapper.find('.u-result__icon--empty').exists()).toBe(true);
   });
 
+  it('切换图片后清除加载失败状态', async () => {
+    const wrapper = mount(UResult, { props: { image: '/a.png' } });
+    await wrapper.find('.u-result__image').trigger('error');
+    expect(wrapper.find('.u-result__image').exists()).toBe(false);
+    await wrapper.setProps({ image: '/b.png' });
+    expect(wrapper.find('.u-result__image').exists()).toBe(true);
+    expect(wrapper.find('.u-result__image').attributes('src')).toBe('/b.png');
+  });
+
   it('icon 插槽优先于图片与默认图标', () => {
     const wrapper = mount(UResult, {
       props: { image: '/custom.svg' },
