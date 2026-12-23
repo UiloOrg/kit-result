@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-result/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 统一展示空、信息、警告、错误、成功与加载状态，共用同一套布局与操作区。
 
 - 分类：反馈

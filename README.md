@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-result/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Displays empty, info, warning, error, success and loading states with one shared layout and action area.
 
 - Category: Feedback
