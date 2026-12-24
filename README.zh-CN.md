@@ -12,7 +12,6 @@
 统一展示空、信息、警告、错误、成功与加载状态，共用同一套布局与操作区。
 
 - 分类：反馈
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-result](https://github.com/UiloOrg/kit-result)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/result](https://uiloorg.github.io/kit/zh-CN/components/result)
 

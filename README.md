@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-result/blob/main/README.
 Displays empty, info, warning, error, success and loading states with one shared layout and action area.
 
 - Category: Feedback
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-result](https://github.com/UiloOrg/kit-result)
 - Documentation: [uiloorg.github.io/kit/components/result](https://uiloorg.github.io/kit/components/result)
 
