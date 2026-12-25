@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-result",
   "version": "1.0.0",
-  "description": "Uilo 统一结果状态组件",
+  "description": "Unified result state component for Uilo",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
